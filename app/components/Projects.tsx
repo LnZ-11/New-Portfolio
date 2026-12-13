@@ -101,7 +101,7 @@ export default function Projects() {
     },
     {
       id: 3,
-      title: "Logistex",
+      title: "Timer",
       description: t.projects.project3.description,
       stack: ["Next.js", "React", "TypeScript", "Zustand"],
       image: "/images/Timer_screenshot.png",

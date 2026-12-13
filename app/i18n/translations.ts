@@ -49,6 +49,14 @@ export const translations = {
                         title: "Vente et maintenance informatique",
                         description: "Vente et maintenance informatique software et hardware (PC, DVR de camera de surveillance, etc.)",
                     },
+                    idhourar: {
+                        title: "Vente et maintenance informatique",
+                        description: "Vente et maintenance informatique software et hardware et installation de réseaux informatiques",
+                    },
+                    asten: {
+                        title: "Technicien Reseau et web",
+                        description: "Maintenance informatique, installation de reseaux (LAN, WAN), développement web (front-end) et automatisation des tâches avec node.js",
+                    },
                 },
                 education: {
                     formation: {
@@ -86,7 +94,7 @@ export const translations = {
                 description: "App de facturation intuitive — créez, envoyez et suivez vos factures en quelques clics. Un outil complet pour remplacer vos feuilles Excel et gagner des heures chaque semaine.",
             },
             project2: {
-                description: "Une application desktop moderne et autonome conçue pour optimiser la gestion des stocks et le suivi des ventes des PME. Conçue selon une approche offline-first, elle offre la fluidité et l'expérience visuelle d'un SaaS moderne, tout en garantissant la sécurité et la rapidité d'une solution locale indépendante d'internet.",
+                description: "Une application Web moderne et autonome conçue pour optimiser la gestion des stocks et le suivi des ventes des PME. Conçue selon une approche offline-first, elle offre la fluidité et l'expérience visuelle d'un SaaS moderne, tout en garantissant la sécurité et la rapidité d'une solution locale indépendante d'internet.",
             },
             project3: {
                 description: "Application de timer avec une interface utilisateur moderne et responsive.",
@@ -115,7 +123,7 @@ export const translations = {
             followTitle: "Suivez-moi",
             followText: "Retrouvez-moi sur les réseaux sociaux et GitHub pour suivre mes projets.",
             locationLabel: "Localisation",
-            locationValue: "Algérie",
+            locationValue: "Canada",
             backToTop: "Retour en haut",
             madeWith: "Fait avec",
             and: "et",
@@ -170,6 +178,14 @@ export const translations = {
                     tizi: {
                         title: "IT Sales and Maintenance",
                         description: "IT software and hardware sales and maintenance (PC, surveillance camera DVR, etc.)",
+                    },
+                    idhourar: {
+                        title: "IT Sales and Maintenance",
+                        description: "IT software and hardware sales and maintenance and computer network installation",
+                    },
+                    asten: {
+                        title: "Network and Web Technician",
+                        description: "IT maintenance, network installation (LAN, WAN), web development (front-end), and task automation with node.js",
                     },
                 },
                 education: {
@@ -237,7 +253,7 @@ export const translations = {
             followTitle: "Follow Me",
             followText: "Find me on social media and GitHub to follow my projects.",
             locationLabel: "Location",
-            locationValue: "Algeria",
+            locationValue: "Canada",
             backToTop: "Back to top",
             madeWith: "Made with",
             and: "and",

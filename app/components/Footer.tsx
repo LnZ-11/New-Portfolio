@@ -62,12 +62,12 @@ export default function Footer() {
                 <div>
                   <p className="font-medium text-foreground">WhatsApp</p>
                   <a
-                    href="https://wa.me/213542858609"
+                    href="https://wa.me/18257491241"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-sm hover:text-primary transition-colors duration-200 flex items-center gap-1"
                   >
-                    +213 542 85 86 09
+                    +1 (825)-749-1241
                     <ExternalLink className="w-3 h-3" />
                   </a>
                 </div>

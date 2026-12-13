@@ -52,10 +52,25 @@ export default function AboutMe() {
     {
       title: t.about.items.experience.tizi.title,
       company: "Tizi Flash",
-      period: "2022 - 2025",
+      period: "2022 - 2024",
       description: t.about.items.experience.tizi.description,
       icon: MonitorCog,
     },
+    {
+      title: t.about.items.experience.idhourar.title,
+      company: "Idhourar Info",
+      period: "2024-2025",
+      description: t.about.items.experience.idhourar.description,
+      icon: MonitorCog,
+    },
+    {
+      title: t.about.items.experience.asten.title,
+      company: "Asten",
+      period: "2025 - 2026",
+      description: t.about.items.experience.asten.description,
+      icon: MonitorCog,
+    }
+
   ];
 
   const education = [
